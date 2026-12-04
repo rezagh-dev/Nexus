@@ -90,6 +90,6 @@
 * **Privacy Policy**: [nexusos.ir/privacy](https://nexusos.ir/privacy/)
 * **Official Website**: [nexusos.ir](https://nexusos.ir)
 * **GitHub**: [@rezagh-dev](https://github.com/rezagh-dev)
-* **Email**: [r.ghazizadeh14@gmail.com](mailto:r.ghazizadeh14@gmail.com)
+* **Email**: [support@nexusos.ir](mailto:support@nexusos.ir)
 
 Designed and developed by **Reza Ghazizadeh**.
