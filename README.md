@@ -5,7 +5,7 @@
   # Nexus
 
   <p align="center">
-    <strong>An offline-first daily planner, deep focus studio, and bio-routine workspace for Android — with optional encrypted cloud sync.</strong>
+    <strong>An offline-first daily planner, deep focus studio, and routine & wellness workspace for Android — with optional encrypted cloud sync.</strong>
   </p>
 
   <p align="center">
