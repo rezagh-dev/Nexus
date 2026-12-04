@@ -5,20 +5,21 @@
   # Nexus
 
   <p align="center">
-    <strong>A clean, local-first daily planner, deep focus timer, and bio-routine workspace for Android.</strong>
+    <strong>An offline-first daily planner, deep focus studio, and bio-routine workspace for Android — with optional encrypted cloud sync.</strong>
   </p>
 
   <p align="center">
-    <a href="https://github.com/rezagh-dev/Nexus/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-00D2D3?style=flat-square" alt="Release v1.0.0" /></a>
+    <a href="https://github.com/rezagh-dev/Nexus/releases"><img src="https://img.shields.io/badge/Release-v1.1.0-00D2D3?style=flat-square" alt="Release v1.1.0" /></a>
     <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Framework-Flutter-02569B?style=flat-square" alt="Flutter" /></a>
-    <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=flat-square" alt="Android 8.0+" />
+    <img src="https://img.shields.io/badge/Platform-Android%207.0%2B%20(minSdk%2024)-3DDC84?style=flat-square" alt="Android 7.0+ (minSdk 24)" />
     <img src="https://img.shields.io/badge/Access-Free%20to%20Use-10B981?style=flat-square" alt="Free to Use" />
   </p>
 
   <p align="center">
-    <a href="https://github.com/rezagh-dev/Nexus/releases/latest/download/Nexus_v1.0.0.apk"><strong>Download APK</strong></a> ·
-    <a href="https://rezagh-dev.github.io/Nexus/"><strong>Website</strong></a> ·
-    <a href="mailto:r.ghazizadeh14@gmail.com"><strong>Report Issue</strong></a>
+    <a href="https://nexusos.ir"><strong>Official Website &amp; Download</strong></a> ·
+    <a href="https://github.com/rezagh-dev/Nexus/releases"><strong>GitHub Releases</strong></a> ·
+    <a href="https://nexusos.ir/privacy/"><strong>Privacy Policy</strong></a> ·
+    <a href="mailto:r.ghazizadeh14@gmail.com"><strong>Support</strong></a>
   </p>
 
 </div>
@@ -27,26 +28,42 @@
 
 ## About Nexus
 
-Nexus is an all-in-one productivity workspace designed for professionals, developers, creators, and students to plan daily schedules, stay in deep focus with a reliable lock-screen timer, and analyze personal productivity over time. Built with privacy and consistency at its core, the application integrates daily habit tracking—including sleep routines, supplements, and nutrition logs—into a single distraction-free dashboard. All personal schedules, statistics, and session data remain stored 100% locally on your device with zero cloud tracking or mandatory accounts.
+**Nexus** is an all-in-one personal productivity workspace built for professionals, developers, creators, and students to structure daily tasks, sustain deep focus, and manage physical recovery routines. Designed around an offline-first architecture, Nexus works seamlessly on your device with no account required for local use—and when you want cross-device continuity, optional end-to-end cloud sync protects and synchronizes your workspace via your `NX-ID` and `NX-REC` recovery key.
 
 ---
 
-## Screenshots
+## Core Features (v1.1.0)
 
-| Daily Planner | Focus Timer | Analytics | Bio-Routine |
+* **Offline-First Daily Planner & Task Management**: Plan time-blocked sessions, duration-based tasks, and unscheduled checklist items with custom subject colors and daily quick notes. Operates 100% locally with zero account requirement.
+* **Optional End-to-End Cloud Sync (`NX-ID` & `NX-REC`)**: Synchronize tasks, focus logs, routines, and progression seamlessly across devices. Protected with `HTTPS/TLS` transport, `bcrypt` credential hashing, and hardware-backed Android `Secure Storage` alongside a personal `NX-REC` recovery key.
+* **Deep Focus Pomodoro Timer & Manual Logging**: Run structured Pomodoro intervals or open-ended focus sessions with background execution, custom alarm sounds, and full-screen lock-screen notifications—or log completed deep-work sessions manually at any time.
+* **Routine & Wellness Tracking**: Optimize daily energy with interactive **90-minute ultradian sleep cycle** planning, **nutrition & macro tracking** (calories, protein, carbs, fats), and scheduled **medication & supplement reminders**.
+* **Gamified Progression**: Earn XP from real completed focus sessions, climb through Levels and 8 rank tiers (*Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster, and Legend*), maintain **Daily Streaks**, and protect your consistency with **Recovery Shields**.
+* **Bilingual, Dual-Calendar & Dual-Theme**: Instant switching between **English (`EN`)** and **Persian (`FA`)**, native **Gregorian** and **Jalali (Solar)** calendars, and engineered **Obsidian Dark** and **Light** themes.
+
+---
+
+## Screenshots Gallery
+
+### Obsidian Dark Mode
+
+| Daily Planner | Focus Studio | Sleep &amp; Recovery | Nutrition &amp; Meds |
 | :---: | :---: | :---: | :---: |
-| <img src="screenshots/01_planner.jpg" width="200" alt="Daily Planner" /> | <img src="screenshots/02_focus.jpg" width="200" alt="Focus Timer" /> | <img src="screenshots/03_analytics.jpg" width="200" alt="Analytics" /> | <img src="screenshots/04_routine.jpg" width="200" alt="Bio-Routine" /> |
+| <img src="screenshots/en-dark/plan.jpg" width="200" alt="Nexus Dark Mode - Daily Planner" /> | <img src="screenshots/en-dark/focus.jpg" width="200" alt="Nexus Dark Mode - Focus Studio" /> | <img src="screenshots/en-dark/sleep.jpg" width="200" alt="Nexus Dark Mode - Sleep Cycles" /> | <img src="screenshots/en-dark/nutrition.jpg" width="200" alt="Nexus Dark Mode - Nutrition and Meds" /> |
 
----
+| Monthly Trends | Deep Analytics | Legend Protocol |
+| :---: | :---: | :---: |
+| <img src="screenshots/en-dark/analytics-1.jpg" width="200" alt="Nexus Dark Mode - Monthly Trends" /> | <img src="screenshots/en-dark/analytics-2.jpg" width="200" alt="Nexus Dark Mode - Deep Analytics" /> | <img src="screenshots/en-dark/legend.jpg" width="200" alt="Nexus Dark Mode - Legend Protocol" /> |
 
-## Core Features & Options
+### Light Mode
 
-* **Daily Study & Work Planner**: Plan, prioritize, and color-code time blocks by project or subject. Track completed hours against daily goals, write quick focus notes, and toggle effortlessly between Gregorian and Jalali (Solar) calendar formats.
-* **Focus Timer & Stopwatch**: Choose between an interval countdown timer or an open-ended stopwatch. Includes customizable alarm sounds, reliable background operation, and a persistent lock-screen alarm overlay with a `Slide to Stop` slider.
-* **Study & Time Analytics**: View clear visual breakdowns of your time investments. Review daily and weekly timelines, time allocations per task category, and cumulative hours worked down to the minute.
-* **Bio & Routine Tracker**: Track supporting habits that influence mental and physical stamina. Log sleep hours, maintain supplement or medication checklists, and monitor daily meal timings.
-* **Level & XP Progression**: Gain momentum through a lightweight progression system. Earn 100 XP for every completed hour of focus to advance across 8 rank tiers (*Bronze, Silver, Gold, Platinum, Diamond, Master, Grandmaster, and Legend*).
-* **Customization & Data Control**: Toggle between tailored Dark and Light themes, switch languages between English and Persian, configure daily reminder notifications, and export or import your data anytime using clean local JSON backups.
+| Daily Planner | Focus Studio | Sleep &amp; Recovery | Nutrition &amp; Meds |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/en-light/plan.jpg" width="200" alt="Nexus Light Mode - Daily Planner" /> | <img src="screenshots/en-light/focus.jpg" width="200" alt="Nexus Light Mode - Focus Studio" /> | <img src="screenshots/en-light/sleep.jpg" width="200" alt="Nexus Light Mode - Sleep Cycles" /> | <img src="screenshots/en-light/nutrition.jpg" width="200" alt="Nexus Light Mode - Nutrition and Meds" /> |
+
+| Monthly Trends | Deep Analytics | Legend Protocol |
+| :---: | :---: | :---: |
+| <img src="screenshots/en-light/analytics-1.jpg" width="200" alt="Nexus Light Mode - Monthly Trends" /> | <img src="screenshots/en-light/analytics-2.jpg" width="200" alt="Nexus Light Mode - Deep Analytics" /> | <img src="screenshots/en-light/legend.jpg" width="200" alt="Nexus Light Mode - Legend Protocol" /> |
 
 ---
 
@@ -54,23 +71,25 @@ Nexus is an all-in-one productivity workspace designed for professionals, develo
 
 * **Framework**: Flutter & Dart
 * **State Management**: GetX
-* **Storage**: On-Device Local Storage & Full-State JSON Backup Engine
+* **Local & Sync Architecture**: Offline-First On-Device Storage + Optional Cloud Sync (`NX-ID` / `NX-REC`)
+* **Security**: `HTTPS/TLS` Transport, `bcrypt` Hashing, & Android `Secure Storage`
 * **Native Integration**: Android Kotlin (`AlarmManager`, `WakeLock`, and Lock-Screen Window Flags)
 
 ---
 
 ## Installation
 
-1. Download the latest release package [**`Nexus_v1.0.0.apk`**](https://github.com/rezagh-dev/Nexus/releases/latest/download/Nexus_v1.0.0.apk) from the [Releases](https://github.com/rezagh-dev/Nexus/releases) page.
-2. Tap the downloaded APK on your Android device (Android 8.0 or higher). If prompted, enable **"Allow from this source"** in your browser settings.
-3. Open Nexus and start organizing your schedule immediately—no account setup or internet connection required.
+1. Visit the official website at [**nexusos.ir**](https://nexusos.ir) or open [**GitHub Releases**](https://github.com/rezagh-dev/Nexus/releases) to download **Nexus v1.1.0** for Android (`Android 7.0+` / `minSdk 24`).
+2. Tap the downloaded APK on your device. If prompted, allow installation from your browser source.
+3. Launch Nexus to start planning locally right away—or optionally enable cloud sync with your `NX-ID` and `NX-REC` key.
 
 ---
 
-## Author & Contact
+## Privacy & Author
 
-Designed and developed by **Reza Ghazizadeh**.
-
+* **Privacy Policy**: [nexusos.ir/privacy](https://nexusos.ir/privacy/)
+* **Official Website**: [nexusos.ir](https://nexusos.ir)
 * **GitHub**: [@rezagh-dev](https://github.com/rezagh-dev)
 * **Email**: [r.ghazizadeh14@gmail.com](mailto:r.ghazizadeh14@gmail.com)
-* **Live Showcase**: [rezagh-dev.github.io/Nexus](https://rezagh-dev.github.io/Nexus/)
+
+Designed and developed by **Reza Ghazizadeh**.
