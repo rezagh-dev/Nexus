@@ -5,7 +5,8 @@
   # Nexus
 
   <p align="center">
-    <strong>An offline-first daily planner, deep focus studio, and routine & wellness workspace for Android — with optional encrypted cloud sync.</strong>
+    <strong>Nexus — A free, ad-free cloud-synced daily planner, Pomodoro focus timer, and life-routine workspace for Android, built for work, personal goals, and seamless continuity.</strong><br />
+    <span dir="rtl"><strong>نکسوس — پلنر روزانه و اپلیکیشن برنامه‌ریزی، تایمر تمرکز و پومودورو و مدیریت روتین با همگام‌سازی ابری امن برای کار، اهداف شخصی و تداوم در هر دستگاه.</strong></span>
   </p>
 
   <p align="center">
@@ -16,10 +17,11 @@
   </p>
 
   <p align="center">
-    <a href="https://nexusos.ir"><strong>Official Website &amp; Download</strong></a> ·
+    <a href="https://nexusos.ir"><strong>Official Website &amp; Download (nexusos.ir)</strong></a> ·
+    <a href="https://cafebazaar.ir/app/com.nexus.studyplanner"><strong>Cafe Bazaar</strong></a> ·
     <a href="https://github.com/rezagh-dev/Nexus/releases"><strong>GitHub Releases</strong></a> ·
     <a href="https://nexusos.ir/privacy/"><strong>Privacy Policy</strong></a> ·
-    <a href="mailto:r.ghazizadeh14@gmail.com"><strong>Support</strong></a>
+    <a href="mailto:support@nexusos.ir"><strong>Support</strong></a>
   </p>
 
 </div>
@@ -90,6 +92,6 @@
 * **Privacy Policy**: [nexusos.ir/privacy](https://nexusos.ir/privacy/)
 * **Official Website**: [nexusos.ir](https://nexusos.ir)
 * **GitHub**: [@rezagh-dev](https://github.com/rezagh-dev)
-* **Email**: [support@nexusos.ir](mailto:support@nexusos.ir)
+* **Email**: [r.ghazizadeh14@gmail.com](mailto:r.ghazizadeh14@gmail.com)
 
 Designed and developed by **Reza Ghazizadeh**.
